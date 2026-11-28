@@ -11,7 +11,7 @@
 <!-- COMMUNICATING PALESTINE -->
 <!-- ========================= -->
 
-### CLICK HERE 👇
+#### CLICK HERE 👇
 
 <p align="center">
   <a href="https://communicatingpalestine.org" target="_blank">
